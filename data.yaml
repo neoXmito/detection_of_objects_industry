@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 18
+names: ['Glass', 'Gloves', 'Goggles', 'Helmet', 'No-Helmet', 'No-Vest', 'Person', 'Safety-Boot', 'Safety-Vest', 'Vest', 'helmet', 'no helmet', 'no vest', 'no_helmet', 'no_vest', 'protective_suit', 'vest', 'worker']
+
+roboflow:
+  workspace: ensam-swz2h
+  project: equipements_detection
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/ensam-swz2h/equipements_detection/dataset/2
